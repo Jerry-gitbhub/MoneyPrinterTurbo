@@ -71,9 +71,11 @@ from webui.settings.llm import (
     get_llm_provider_label,
 )
 
+PAGE_TITLE = "视频生成引擎"
+
 st.set_page_config(
-    page_title="MoneyPrinterTurbo",
-    page_icon="🤖",
+    page_title=PAGE_TITLE,
+    page_icon=str(Path(__file__).with_name("favicon.png")),
     layout="wide",
     initial_sidebar_state="auto",
     menu_items={
@@ -174,7 +176,7 @@ def _render_brand(available_update: str | None = None):
     st.markdown(
         f"""
         <h1 class="mpt-brand">
-            <span class="mpt-brand__name">MoneyPrinterTurbo</span>
+            <span class="mpt-brand__name">{PAGE_TITLE}</span>
             <a class="mpt-brand__version"
                href="https://github.com/harry0703/MoneyPrinterTurbo"
                target="_blank"
